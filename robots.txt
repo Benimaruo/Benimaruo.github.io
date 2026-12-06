@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://benimaruo.github.io/sitemap.xml

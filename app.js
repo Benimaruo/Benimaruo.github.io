@@ -1,0 +1,2 @@
+var T=document.querySelectorAll("#tabs button"),C=document.querySelectorAll("#list .card");
+T.forEach(function(b,i){b.onclick=function(){T.forEach(function(x){x.setAttribute("aria-pressed",x===b)});C.forEach(function(a){a.hidden=!(i==0||a.dataset.c==b.textContent)})}});
