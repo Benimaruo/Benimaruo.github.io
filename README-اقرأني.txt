@@ -1,16 +1,18 @@
-كيف تضيف خبراً جديداً:
-1) انسخ الملف TEMPLATE-article.html وسمّه article-8.html (ثم 9 وهكذا).
-2) افتحه في Notepad أو VS Code وغيّر: العنوان، القسم، الوقت، الفقرات.
-3) في index.html أضف بطاقة جديدة داخل <section class="grid" id="list"> بنسخ أي بطاقة <article class="card"> وتغيير العنوان والرابط والقسم.
-4) أضف رابط الخبر الجديد في sitemap.xml.
-5) ارفع المجلد كله على Cloudflare Pages مرة أخرى.
+مشروع موقع "الخبر اليوم" (موقع ثابت جاهز لـ GitHub Pages)
 
-قبل النشر:
-- غيّر benimaruo.github.io في sitemap.xml و robots.txt إلى رابط موقعك الفعلي.
-- غيّر info@example.com في contact.html إلى بريدك.
-- عدّل صفحة من نحن بأسماء فريقك، واستبدل الأخبار التجريبية بأخبار حقيقية.
+الملفات:
+index.html  الصفحة الرئيسية        article-*.html  صفحات الأخبار
+sports-brief.html  موجز الرياضة    about / contact / privacy / 404  صفحات الموقع
+style.css  التنسيق    app.js  فلترة الأقسام    sitemap.xml و robots.txt  لمحركات البحث
+images/  الصور (رسوم أصلية بصيغة SVG مصنوعة للموقع)
 
-إضافة صورة لخبر:
-1) ضع الصورة في مجلد images (بحجم صغير، أقل من 200 كيلوبايت).
-2) في ملف الخبر ضع السطر: <img src="images/اسم-الصورة.jpg" alt="وصف الصورة" loading="lazy">
-3) استخدم صوراً تملك حقوقها أو من مواقع مجانية مثل Unsplash أو Pexels، ولا تنسخ صور مواقع أخرى.
+الصور:
+- لكل خبر رسم جاهز: images/اسم-الخبر.svg
+- لاستبدال أي رسم بصورتك الخاصة: ارفع صورة بنفس الاسم وبامتداد jpg (مثل article-9.jpg) وستظهر تلقائياً بدل الرسم.
+- صورتك الشخصية: ارفع images/author.jpg وستظهر في صفحة من نحن وبجانب اسم الكاتب.
+
+إضافة خبر جديد:
+1) انسخ TEMPLATE-article.html باسم جديد (article-13.html) وعدّل النص.
+2) أضف رسماً أو صورة باسم article-13 في مجلد images (jpg أو svg).
+3) انسخ بطاقة <article class="card"> في index.html وغيّر الرابط والعنوان والقسم.
+4) أضف الرابط في sitemap.xml ثم ارفع الملفات.
